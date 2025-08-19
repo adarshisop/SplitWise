@@ -1,0 +1,17 @@
+public class Transaction {
+    private User from ; 
+    private User to ;
+    private double amount ;
+
+
+    public Transaction(User from , User to , double amount){
+        this.amount = amount;
+        this.from = from;
+        this.to = to ;
+    }
+
+    public User getFrom() {return from ;}
+    public User getTo() {return to ;}
+    public double getAmount() {return amount;}
+    
+}
